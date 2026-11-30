@@ -8,8 +8,6 @@
 
 **A modern, full-stack social media platform built with React, Express, and MongoDB.** Real-time messaging, ephemeral stories, smart automations, and professional-grade architecture.
 
-**Live Demo:** [ping-up-smoky.vercel.app](https://ping-up-smoky.vercel.app)
-
 ---
 
 ## 🚀 Features
